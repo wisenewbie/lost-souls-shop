@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost Souls | Drop 001</title>
+<meta name="description" content="Lost Souls Drop 001: concept storefront mockup.">
+<link rel="icon" href="wordmark-stack.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&display=swap">
+<style>
+:root{--ink:#0E0E0E;--panel:#1A1A1A;--bone:#F3EEE2;--gold:#F2B21B;--red:#D7261E;--mute:#C9C3B6;--line:#6B675F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--bone);font-family:Archivo,system-ui,sans-serif}
+button{font-family:inherit;cursor:pointer}
+a{color:var(--gold)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.bar{background:var(--gold);color:#111;text-align:center;padding:10px 16px;font-weight:900;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+header.wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+header img{height:64px;display:block}
+nav{display:flex;align-items:center;gap:28px;font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+nav a{color:var(--bone);text-decoration:none;padding:12px 0}
+nav a.bag{background:var(--gold);color:#111;padding:13px 20px;border-radius:999px;font-weight:900}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:32px;padding-top:24px;padding-bottom:56px}
+.hero>div{flex:1 1 340px;min-width:0}
+.hero h1{margin:0 0 24px}
+.hero h1 img{width:100%;max-width:520px;display:block}
+.hero p{margin:0 0 24px;font-size:22px;line-height:1.4;font-weight:500;max-width:440px}
+.cta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:900;font-size:17px;letter-spacing:.06em;text-transform:uppercase;padding:18px 32px;border-radius:999px;border:3px solid var(--bone)}
+.hero .art img{width:100%;display:block}
+.head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+h2{margin:0;font-size:40px;font-weight:900;text-transform:uppercase;letter-spacing:.02em}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{min-height:44px;padding:0 20px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--bone);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.pill[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#111;font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px;padding-bottom:64px}
+.card{background:var(--panel);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pic{background:#D9D4C8;padding:18px;position:relative}
+.pic img{width:100%;aspect-ratio:1/1;object-fit:contain;display:block}
+.tag{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-weight:900;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.info{padding:18px;display:flex;flex-direction:column;gap:12px;flex-grow:1}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+h3{margin:0;font-size:18px;font-weight:900;text-transform:uppercase}
+.price{font-size:18px;font-weight:700;color:var(--gold)}
+.note{margin:0;font-size:14px;line-height:1.45;color:var(--mute)}
+.sizes{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.size{min-width:44px;min-height:44px;padding:0 12px;border-radius:10px;border:2px solid var(--line);background:transparent;color:var(--bone);font-weight:700;font-size:14px}
+.size[aria-pressed=true]{background:var(--bone);border-color:var(--bone);color:#111;font-weight:900}
+.add{min-height:48px;border-radius:999px;border:0;background:var(--gold);color:#111;font-weight:900;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+#bag{background:var(--panel)}
+#bag .inner{max-width:880px;margin:0 auto;padding:56px 24px;display:flex;flex-direction:column;gap:20px}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:14px;background:var(--ink);border-radius:14px}
+.line img{width:72px;height:72px;object-fit:contain;background:#D9D4C8;border-radius:10px;padding:6px}
+.line .what{flex:1 1 180px;min-width:0}
+.line .what b{display:block;font-weight:900;text-transform:uppercase}
+.line .what span{font-size:14px;color:var(--mute)}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:transparent;color:var(--bone);font-size:20px;font-weight:700}
+.qty span{min-width:24px;text-align:center;font-weight:900}
+.lt{min-width:64px;text-align:right;font-weight:900;font-size:17px;color:var(--gold)}
+.sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:22px;font-weight:900;text-transform:uppercase}
+.sum span{color:var(--gold)}
+.sum button{min-height:52px;padding:0 36px;border-radius:999px;border:3px solid var(--bone);background:var(--red);color:#fff;font-weight:900;font-size:16px;letter-spacing:.06em;text-transform:uppercase}
+.msg{margin:0;padding:14px 18px;border-radius:12px;background:var(--ink);border:2px solid var(--gold);font-size:15px}
+footer.wrap{padding-top:32px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--mute)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Concept mockup · Drop 001 lands [LAUNCH DATE]</div>
+<header class="wrap">
+<a href="#top"><img src="wordmark-stack.svg" alt="Lost Souls"></a>
+<nav><a href="#shop">Shop</a><a class="bag" href="#bag">Bag (<span id="count">0</span>)</a></nav>
+</header>
+<main>
+<section id="top" class="wrap hero">
+<div>
+<h1><img src="wordmark-stack.svg" alt="Lost Souls"></h1>
+<p>Drop 001. Eight pieces: tees, hoodies, headwear and a tote.</p>
+<a class="cta" href="#shop">Shop the drop</a>
+</div>
+<div class="art"><img src="hero-art.svg" alt="A shouting mouth with a gold grill that reads Lost Souls"></div>
+</section>
+<section id="shop" class="wrap">
+<div class="head"><h2>Drop 001</h2><div class="pills" id="pills"></div></div>
+<div class="grid" id="grid"></div>
+</section>
+<section id="bag"><div class="inner"><h2>Your bag</h2><div id="lines"></div></div></section>
+</main>
+<footer class="wrap"><span>Lost Souls</span><span>[INSTAGRAM HANDLE] · [CONTACT EMAIL]</span></footer>
+<script>
+var A=['S','M','L','XL'],O=['One size'];
+var P=[
+{id:'hero-tee',cat:'Tees',name:'Scream Tee',price:38,alt:'Black tee with the full Lost Souls graphic on the back',note:'Full graphic on the back. Black.',sizes:A},
+{id:'bubble-tee',cat:'Tees',name:'Bubble Tee',price:38,alt:'Red tee with Lost Souls in bone bubble letters',note:'Bubble wordmark on the chest. Red.',sizes:A,bubble:1},
+{id:'icon-tee',cat:'Tees',name:'Icon Tee',price:34,alt:'Bone tee with a small grill icon on the chest',note:'Small grill icon on the chest. Bone.',sizes:A},
+{id:'bubble-hoodie',cat:'Hoodies',name:'Bubble Hoodie',price:78,alt:'Bone hoodie with Lost Souls in gold bubble letters',note:'Gold bubble wordmark. Bone.',sizes:A,bubble:1},
+{id:'grill-hoodie',cat:'Hoodies',name:'Grill Hoodie',price:74,alt:'Black hoodie with the white grill wordmark',note:'One-color grill on the chest. Black.',sizes:A},
+{id:'beanie',cat:'Headwear',name:'LS Beanie',price:28,alt:'Black beanie with an LS grill patch',note:'Embroidered LS patch on the cuff.',sizes:O},
+{id:'cap',cat:'Headwear',name:'Grill Cap',price:32,alt:'Red cap with the grill icon on the front',note:'Grill icon on the front. Red.',sizes:O},
+{id:'tote',cat:'Extras',name:'Scream Tote',price:22,alt:'Bone tote bag with the full Lost Souls graphic',note:'Full graphic on canvas. Bone.',sizes:O}];
+var S={cat:'All',size:{},cart:{},added:null,done:false};
+function sz(p){return S.size[p.id]||(p.sizes.length>1?'M':p.sizes[0]);}
+function render(){
+ document.getElementById('pills').innerHTML=['All','Tees','Hoodies','Headwear','Extras'].map(function(c){
+  return '<button class="pill" data-cat="'+c+'" aria-pressed="'+(S.cat===c)+'">'+c+'</button>';}).join('');
+ document.getElementById('grid').innerHTML=P.filter(function(p){return S.cat==='All'||p.cat===S.cat;}).map(function(p){
+  var cur=sz(p);
+  return '<article class="card"><div class="pic"><img src="'+p.id+'.svg" alt="'+p.alt+'">'+(p.bubble?'<span class="tag">Bubble letters</span>':'')+'</div>'+
+  '<div class="info"><div class="row"><h3>'+p.name+'</h3><span class="price">$'+p.price+'</span></div><p class="note">'+p.note+'</p>'+
+  '<div class="sizes">'+p.sizes.map(function(s){return '<button class="size" data-id="'+p.id+'" data-size="'+s+'" aria-pressed="'+(s===cur)+'">'+s+'</button>';}).join('')+'</div>'+
+  '<button class="add" data-add="'+p.id+'">'+(S.added===p.id?'Added to bag':'Add to bag')+'</button></div></article>';}).join('');
+ var keys=Object.keys(S.cart),count=0,total=0;
+ var html=keys.map(function(k){var a=k.split('|'),p=P.filter(function(x){return x.id===a[0];})[0],q=S.cart[k];count+=q;total+=q*p.price;
+  return '<div class="line"><img src="'+p.id+'.svg" alt=""><div class="what"><b>'+p.name+'</b><span>Size '+a[1]+'</span></div>'+
+  '<div class="qty"><button data-key="'+k+'" data-by="-1" aria-label="Remove one">−</button><span>'+q+'</span><button data-key="'+k+'" data-by="1" aria-label="Add one">+</button></div><div class="lt">$'+(q*p.price)+'</div></div>';}).join('');
+ if(!keys.length){html='<p class="note" style="font-size:17px">Your bag is empty. Pick a size and add something from the drop.</p>';}
+ else{html='<div style="display:flex;flex-direction:column;gap:20px">'+html+'<div class="sum"><div>Subtotal <span>$'+total+'</span></div><button data-checkout="1">Checkout</button></div>'+
+  (S.done?'<p class="msg" role="status">This is a concept mockup, so checkout is not connected to payments.</p>':'')+'</div>';}
+ document.getElementById('lines').innerHTML=html;
+ document.getElementById('count').textContent=count;
+}
+function bump(k,by){var n=(S.cart[k]||0)+by;if(n<=0){delete S.cart[k];}else{S.cart[k]=n;}S.done=false;}
+document.addEventListener('click',function(e){
+ var t=e.target.closest('button');if(!t)return;var d=t.dataset;
+ if(d.cat){S.cat=d.cat;}
+ else if(d.size){S.size[d.id]=d.size;S.added=null;}
+ else if(d.add){var p=P.filter(function(x){return x.id===d.add;})[0];bump(p.id+'|'+sz(p),1);S.added=p.id;}
+ else if(d.key){bump(d.key,+d.by);}
+ else if(d.checkout){S.done=true;}
+ else return;
+ render();
+});
+render();
+</script>
+</body>
+</html>
